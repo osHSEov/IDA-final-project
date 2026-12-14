@@ -1,0 +1,12 @@
+# Python 3.12+. Versions used to produce the submitted results.
+numpy==2.5.5
+pandas==3.1.1
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+seaborn==0.13.2
+joblib==1.6.0
+
+# To open and run the notebook
+ipykernel==7.4.0
+nbconvert==7.18.0

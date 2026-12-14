@@ -1,0 +1,4 @@
+# Normalise line endings for text files; never diff or merge the PDFs.
+* text=auto
+*.pdf binary
+*.png binary
