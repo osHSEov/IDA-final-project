@@ -54,4 +54,7 @@ Kaggle Playground Series S6E11, *Predicting Credit Card Fraud*: 699,960 labelled
 
 ## Authors
 
-Oleg Evtushenko <!-- add the other group members here -->
+- Oleg Evtushenko
+- Artem Mitin
+- Artem Oskin
+- Karim Sadykov
